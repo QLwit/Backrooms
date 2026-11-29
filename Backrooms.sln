@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CE20-8DCB-4060-AF2B-22829C112910}") = "Backrooms", "Backrooms.vcxproj", "{19F37620-027A-44ED-B8C5-6644446662CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{19F37620-027A-44ED-B8C5-6644446662CB}.Debug|x64.ActiveCfg = Debug|x64
+		{19F37620-027A-44ED-B8C5-6644446662CB}.Debug|x64.Build.0 = Debug|x64
+		{19F37620-027A-44ED-B8C5-6644446662CB}.Release|x64.ActiveCfg = Release|x64
+		{19F37620-027A-44ED-B8C5-6644446662CB}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

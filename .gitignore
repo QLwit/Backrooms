@@ -1,0 +1,20 @@
+# Visual Studio / 构建产物
+[Bb]in/
+[Oo]bj/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+.vs/
+
+# CMake 产物
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
